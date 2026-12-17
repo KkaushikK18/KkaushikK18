@@ -1,106 +1,28 @@
-<!--
-  KkaushikK18 — GitHub profile README
-  All README images are stored in this repository under /assets.
--->
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kkaushikk18"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=kkaushikk18&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=kkaushikk18&mode=dark&v=2026-11-11" width="100%" alt="Kaushik's repositories as a metro map, one line per language" />
+</picture></a>
 
-<div align="center">
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Kaushik Kumar — Computer Science, AI and Software Engineering" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=kkaushikk18&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=kkaushikk18&mode=dark&v=2026-11-11" width="100%" alt="About Kaushik: learning and building" />
+</picture>
 
-### Building practical AI systems, from models to usable products.
+<a href="https://github.com/KkaushikK18/RiskStream"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=kkaushikk18&i=0&r=RiskStream&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=kkaushikk18&i=0&r=RiskStream&mode=dark&v=2026-11-11" width="49%" alt="RiskStream: " /></picture></a> <a href="https://github.com/KkaushikK18/Text2SQL-using-LLMs-RAG-and-Vector-DBs"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=kkaushikk18&i=1&r=Text2SQL-using-LLMs-RAG-and-Vector-DBs&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=kkaushikk18&i=1&r=Text2SQL-using-LLMs-RAG-and-Vector-DBs&mode=dark&v=2026-11-11" width="49%" alt="Text2SQL-using-LLMs-RAG-and-Vector-DBs: " /></picture></a>
+<a href="https://github.com/KkaushikK18/Sentin-AI-AI-Powered-Behavior-Anamoly-Detection"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=kkaushikk18&i=2&r=Sentin-AI-AI-Powered-Behavior-Anamoly-Detection&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=kkaushikk18&i=2&r=Sentin-AI-AI-Powered-Behavior-Anamoly-Detection&mode=dark&v=2026-11-11" width="49%" alt="Sentin-AI-AI-Powered-Behavior-Anamoly-Detection: " /></picture></a> <a href="https://github.com/KkaushikK18/Image-Forgery-Detection"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=kkaushikk18&i=3&r=Image-Forgery-Detection&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=kkaushikk18&i=3&r=Image-Forgery-Detection&mode=dark&v=2026-11-11" width="49%" alt="Image-Forgery-Detection: " /></picture></a>
 
-[**Portfolio**](https://kaushik18portfolio.vercel.app/) &nbsp;·&nbsp;
-[**Email**](mailto:kaushikk06703@gmail.com) &nbsp;·&nbsp;
-[**GitHub**](https://github.com/KkaushikK18)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=kkaushikk18&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=kkaushikk18&mode=dark&v=2026-11-11" width="100%" alt="Languages: Python, TypeScript, HTML, JavaScript, CSS, Jupyter Notebook" />
+</picture>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=kkaushikk18&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=kkaushikk18&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
----
+<a href="https://github.com/kkaushikk18">GitHub</a>
 
-## About
-
-I'm interested in building reliable, end-to-end software with a focus on **Machine Learning, Deep Learning, and Generative AI**.
-
-- Exploring LLM applications, retrieval-augmented generation, and Text-to-SQL systems.
-- Building with PyTorch and computer vision, including image-forgery detection.
-- Interested in the engineering behind AI products: data pipelines, APIs, evaluation, and deployment.
-- Strengthening problem-solving, backend development, and system design fundamentals.
-
-## Tech stack
-
-<div align="center">
-
-<img src="./assets/tech-stack.svg" width="100%" alt="Programming languages, machine learning, GenAI, backend and platform technologies" />
-
-</div>
-
-## Selected projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Text2SQL with LLMs + RAG</h3>
-      <p>Natural-language-to-SQL workflow using schema retrieval, embeddings, FAISS, LLM-based SQL generation, validation, and database execution.</p>
-      <a href="https://github.com/KkaushikK18/Text2SQL-using-LLMs-RAG-and-Vector-DBs">Explore repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Sentin AI</h3>
-      <p>AI-powered behavior anomaly detection project focused on identifying unusual patterns from data.</p>
-      <a href="https://github.com/KkaushikK18/Sentin-AI-AI-Powered-Behavior-Anamoly-Detection">Explore repository →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Image Forgery Detection</h3>
-      <p>Deep-learning image manipulation detection using computer-vision techniques and model interpretability.</p>
-      <a href="https://github.com/KkaushikK18/Image-Forgery-Detection">Explore repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Full-stack applications</h3>
-      <p>Web applications combining backend services, databases, and user-facing interfaces.</p>
-      <a href="https://github.com/KkaushikK18/Job-Portal">Job Portal</a> ·
-      <a href="https://github.com/KkaushikK18/BloodBond">BloodBond</a> ·
-      <a href="https://github.com/KkaushikK18/Credit-Score">Credit Score</a>
-    </td>
-  </tr>
-</table>
-
-<details>
-  <summary><strong>More repositories</strong></summary>
-
-  - **AI / ML:** [Movie Recommendation](https://github.com/KkaushikK18/Movie-Recommendation), [AI Risk Prediction Engine](https://github.com/KkaushikK18/AI-Driven-Risk-Prediction-Engine-for-Chronic-Care-Patients)
-  - **Computer Science:** [DSA](https://github.com/KkaushikK18/DSA), [A* Path Finder](https://github.com/KkaushikK18/AStarPathFinder)
-  - **NLP:** [Text Preprocessing Basics](https://github.com/KkaushikK18/textPreprocessingBasicsNLP), [TensorTonic Solutions](https://github.com/KkaushikK18/TensorTonic-Solutions)
-</details>
-
-## GitHub activity
-
-Explore my live activity directly on GitHub:
-
-[Contribution activity](https://github.com/KkaushikK18?tab=overview) &nbsp;·&nbsp;
-[Repositories](https://github.com/KkaushikK18?tab=repositories) &nbsp;·&nbsp;
-[Starred projects](https://github.com/KkaushikK18?tab=stars)
-
-## Contribution snake
-
-<div align="center">
-
-<img src="./assets/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake generated from my GitHub contribution graph" />
-
-<sub>Automatically refreshed every day by GitHub Actions.</sub>
-
-</div>
-
----
-
-<div align="center">
-
-**Interested in AI engineering, useful software, and thoughtful collaboration.**
-
-[Portfolio](https://kaushik18portfolio.vercel.app/) &nbsp;·&nbsp;
-[Email](mailto:kaushikk06703@gmail.com) &nbsp;·&nbsp;
-[GitHub](https://github.com/KkaushikK18)
-
-<sub>Thanks for visiting. Feel free to explore my repositories.</sub>
-
-</div>
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=kkaushikk18">GitSkins</a></sub>
